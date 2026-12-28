@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clanko Cranks - Beta en Google Play</title>
+    <link rel="icon" type="image/png" href="icon.png">
+    <meta name="theme-color" content="#141417">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        }
+
+        body {
+            background-color: #121316;
+            color: #e5e5e5;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 24px 16px;
+        }
+
+        .box {
+            width: 100%;
+            max-width: 440px;
+            background: #1c1d22;
+            border: 2px solid #2e3038;
+            padding: 32px 24px;
+            text-align: center;
+        }
+
+        .icon {
+            width: 96px;
+            height: 96px;
+            image-rendering: pixelated;
+            image-rendering: crisp-edges;
+            border: 2px solid #2e3038;
+            display: block;
+            margin: 0 auto 16px;
+            background: #000;
+        }
+
+        .tag {
+            display: inline-block;
+            background: #262830;
+            color: #f5b700;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            padding: 4px 8px;
+            margin-bottom: 12px;
+            border: 1px solid #383a45;
+        }
+
+        h1 {
+            font-size: 24px;
+            font-weight: 800;
+            color: #ffffff;
+            letter-spacing: 0.5px;
+            margin-bottom: 6px;
+            text-transform: uppercase;
+        }
+
+        .desc {
+            font-size: 14px;
+            color: #9da1b0;
+            line-height: 1.4;
+            margin-bottom: 28px;
+        }
+
+        .actions {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            margin-bottom: 24px;
+        }
+
+        .step-card {
+            background: #15161a;
+            border: 1px solid #2e3038;
+            padding: 16px;
+            text-align: left;
+        }
+
+        .step-label {
+            font-size: 11px;
+            font-weight: 700;
+            color: #f5b700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 4px;
+        }
+
+        .step-desc {
+            font-size: 13px;
+            color: #b0b4c3;
+            margin-bottom: 12px;
+            line-height: 1.35;
+        }
+
+        .btn {
+            display: block;
+            width: 100%;
+            padding: 12px 14px;
+            font-size: 14px;
+            font-weight: 700;
+            text-decoration: none;
+            text-align: center;
+            cursor: pointer;
+            border: 2px solid #000;
+            box-shadow: 3px 3px 0 #000;
+            transition: transform 0.1s ease, box-shadow 0.1s ease;
+        }
+
+        .btn:active {
+            transform: translate(2px, 2px);
+            box-shadow: 1px 1px 0 #000;
+        }
+
+        .btn-green {
+            background: #10b981;
+            color: #000000;
+        }
+
+        .btn-green:hover {
+            background: #059669;
+            color: #ffffff;
+        }
+
+        .btn-blue {
+            background: #3b82f6;
+            color: #ffffff;
+        }
+
+        .btn-blue:hover {
+            background: #2563eb;
+        }
+
+        .notice {
+            background: #15161a;
+            border-left: 3px solid #f5b700;
+            padding: 10px 12px;
+            font-size: 12px;
+            color: #8c909e;
+            text-align: left;
+            line-height: 1.4;
+        }
+
+        .notice strong {
+            color: #d1d5db;
+        }
+
+        footer {
+            margin-top: 24px;
+            font-size: 12px;
+            color: #555866;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="box">
+        <img class="icon" src="icon.png" alt="Clanko Cranks Icon">
+        
+        <div>
+            <span class="tag">Android • Beta Cerrada</span>
+        </div>
+
+        <h1>Clanko Cranks</h1>
+        <p class="desc">Sigue estos dos pasos para instalar la versión de prueba desde Google Play.</p>
+
+        <div class="actions">
+            <!-- PASO 1 -->
+            <div class="step-card">
+                <div class="step-label">Paso 1</div>
+                <div class="step-desc">Únete al grupo de evaluadores para que la Play Store te habilite el acceso:</div>
+                <a href="https://groups.google.com/g/clanko-cranks-testers" target="_blank" class="btn btn-green">
+                    Unirse al Grupo de Google
+                </a>
+            </div>
+
+            <!-- PASO 2 -->
+            <div class="step-card">
+                <div class="step-label">Paso 2</div>
+                <div class="step-desc">Acepta la invitación en Google Play e instala el juego en tu dispositivo:</div>
+                <a href="https://play.google.com/apps/testing/com.electrikey.clankocranks" target="_blank" class="btn btn-blue">
+                    Descargar en Google Play
+                </a>
+            </div>
+        </div>
+
+        <div class="notice">
+            <strong>Importante:</strong> Entra a ambos enlaces usando la misma cuenta de Google que tienes activa en tu teléfono.
+        </div>
+
+        <footer>
+            Electrikey
+        </footer>
+    </div>
+
+</body>
+</html>
